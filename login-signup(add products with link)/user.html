@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Browse Products</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    /* Hero greeting banner */
+    .shop-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      padding: 48px 32px 52px;
+      margin: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .shop-hero::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 280px; height: 280px;
+      background: radial-gradient(circle, rgba(201,168,76,.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .shop-hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201,168,76,.3), transparent);
+    }
+
+    .shop-hero h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      color: white;
+      font-weight: 600;
+      position: relative;
+      z-index: 1;
+    }
+
+    .shop-hero p {
+      color: rgba(255,255,255,.5);
+      font-size: 0.9rem;
+      margin-top: 6px;
+      letter-spacing: 0.04em;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* "Available Products" heading from JS is inside #productsList */
+    #productsList > h2 { margin-top: 36px; }
+
+    /* Search / filter bar placeholder for future */
+    .shop-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 32px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shop</h1>
+    <div class="header-actions">
+      <div class="header-cart"><a href="cart.html">Cart (<span id="cartCount">0</span>)</a></div>
+      <button id="logoutBtn">Log Out</button>
+    </div>
+  </header>
+
+  <div class="shop-hero">
+    <h2>Discover Our Collection</h2>
+    <p>Curated products, just for you.</p>
+  </div>
+
+  <div class="container">
+    <div id="productsList">
+      <h2>Available Products</h2>
+      <div id="productsContainer" class="products-container">
+        <!-- Products loaded by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>

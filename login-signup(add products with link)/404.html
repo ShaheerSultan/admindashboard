@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    body {
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background-image:
+        radial-gradient(ellipse 60% 60% at 50% 50%, rgba(201,168,76,.06) 0%, transparent 70%);
+    }
+
+    .error-page {
+      text-align: center;
+      padding: 60px 32px;
+      animation: fadeUp .55s ease both;
+    }
+
+    .error-page .code {
+      font-family: var(--font-display);
+      font-size: clamp(5rem, 15vw, 9rem);
+      font-weight: 700;
+      color: transparent;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      line-height: 1;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .error-page h1 {
+      color: white;
+      font-size: clamp(1.2rem, 3vw, 1.7rem);
+      font-weight: 400;
+      margin-bottom: 12px;
+      opacity: 0.85;
+    }
+
+    .error-page p {
+      color: rgba(255,255,255,.4);
+      font-size: 0.95rem;
+      margin-bottom: 40px;
+      letter-spacing: 0.02em;
+    }
+
+    .error-page a {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      text-decoration: none;
+      padding: 13px 36px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      transition: all var(--transition);
+      box-shadow: var(--shadow-gold);
+    }
+
+    .error-page a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(201,168,76,.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="error-page">
+    <div class="code">404</div>
+    <h1>Page Not Found</h1>
+    <p>The page you're looking for doesn't exist or has been moved.</p>
+    <a href="index.html">Return to Home</a>
+  </div>
+</body>
+</html>
